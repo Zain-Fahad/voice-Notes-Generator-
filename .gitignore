@@ -1,0 +1,4 @@
+voice-note.pdf
+__pycache__/
+*.pyc
+.venv/
